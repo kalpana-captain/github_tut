@@ -34,7 +34,9 @@ int second_largest(int arr[],int n){
         ssmallest=arr[i];
       }
     }
+    cout<<"kalpana";
     return ssmallest; 
+
   }
 
 
