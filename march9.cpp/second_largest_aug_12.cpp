@@ -30,11 +30,11 @@ int second_largest(int arr[],int n){
         smallest=arr[i];
 
       }
-      else if(arr[i]>smallest && arr[i]<ssmallest ){
-        ssmallest=arr[i];
+      
       }
     }
-    cout<<"kalpana";
+    cout<<"kalpana"<<"sharma";
+    
     return ssmallest; 
 
   }
